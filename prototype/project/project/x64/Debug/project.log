@@ -1,4 +1,26 @@
-﻿  Enemy.cpp
-C:\Users\student\Desktop\prototype\project\Source\Enemy.cpp(22,15): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
-C:\Users\student\Desktop\prototype\project\Source\Enemy.cpp(22,12): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
-  project.vcxproj -> C:\Users\student\Desktop\prototype\project\x64\Debug\project.exe
+﻿  imgui.cpp
+  imgui_draw.cpp
+  imgui_impl_dx11.cpp
+  imgui_impl_dx9.cpp
+  imgui_impl_win32.cpp
+  imgui_ja_gryph_ranges.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  App.cpp
+  main.cpp
+  ObjectManager.cpp
+  SceneManager.cpp
+  Time.cpp
+  BootScene.cpp
+  Enemy.cpp
+C:\Users\student\Desktop\PPP\prototype\project\Source\Enemy.cpp(22,15): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\student\Desktop\PPP\prototype\project\Source\Enemy.cpp(22,12): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  Player.cpp
+C:\Users\student\Desktop\PPP\prototype\project\Source\Player.cpp(45,15): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\student\Desktop\PPP\prototype\project\Source\Player.cpp(45,12): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  PlayScene.cpp
+  SceneFactory.cpp
+  TitleScene.cpp
+  コードを生成中...
+  LINK : 前回のインクリメンタル リンクで C:\Users\student\Desktop\PPP\prototype\project\x64\Debug\project.exe が見つからなかったか、ビルドされませんでした。フル リンクを行います。
+  project.vcxproj -> C:\Users\student\Desktop\PPP\prototype\project\x64\Debug\project.exe
